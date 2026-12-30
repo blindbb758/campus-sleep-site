@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="校园睡">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#263961"/><stop offset="1" stop-color="#131f36"/></linearGradient>
+    <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe7b2"/><stop offset="1" stop-color="#f3a371"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#788be3" stop-opacity=".52"/><stop offset="1" stop-color="#788be3" stop-opacity="0"/></radialGradient>
+    <mask id="crescent"><rect width="512" height="512" fill="#fff"/><circle cx="304" cy="192" r="129" fill="#000"/></mask>
+  </defs>
+  <rect width="512" height="512" rx="118" fill="url(#bg)"/>
+  <circle cx="266" cy="248" r="190" fill="url(#glow)"/>
+  <g fill="#fff7df"><circle cx="344" cy="137" r="5" opacity=".82"/><circle cx="128" cy="145" r="4" opacity=".48"/><circle cx="388" cy="260" r="3" opacity=".5"/><circle cx="112" cy="332" r="3" opacity=".42"/></g>
+  <circle cx="236" cy="244" r="136" fill="url(#moon)" mask="url(#crescent)"/>
+  <path d="M319 202c2 22 18 38 40 40-22 2-38 18-40 40-2-22-18-38-40-40 22-2 38-18 40-40Z" fill="#ffecc4"/>
+  <path d="M166 388c33-20 67-30 103-30 38 0 75 11 110 33" fill="none" stroke="#f5a777" stroke-width="10" stroke-linecap="round" opacity=".86"/>
+</svg>
